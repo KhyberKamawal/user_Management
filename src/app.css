@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
